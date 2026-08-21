@@ -2,10 +2,10 @@
 
 ## URL
 Website utama:
-http://localhost/katalog_umkm/
+http://localhost/katalog_umkm_php/index.php
 
 Admin:
-http://localhost/katalog_umkm/admin/
+http://localhost/katalog_umkm_php/admin
 
 Login admin:
 - Username: admin
