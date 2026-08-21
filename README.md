@@ -9,7 +9,7 @@ http://localhost/katalog_umkm/admin/
 
 Login admin:
 - Username: admin
-- Password: admin123
+- Password: anandapahlevi
 
 ## Instalasi
 1. Copy folder `katalog_umkm` ke `htdocs`.
